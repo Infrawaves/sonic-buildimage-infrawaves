@@ -1,0 +1,5 @@
+snmp-trap (0.1) UNRELEASED; urgency=medium
+
+  * Initial release.
+
+ -- Jing Lin <linjing@infrawaves.com>  Sat, 24 Mar 2018 12:48:22 -0700

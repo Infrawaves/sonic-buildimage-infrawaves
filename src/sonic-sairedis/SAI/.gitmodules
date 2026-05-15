@@ -1,0 +1,10 @@
+[submodule "test/ptf"]
+        path = test/ptf
+        url = http://192.168.2.35:8081/infrawaves_nanjin/ptf.git
+[submodule "test/saithrift/ctypesgen"]
+        path = test/saithrift/ctypesgen
+        url = http://192.168.2.35:8081/infrawaves_nanjin/ctypesgen.git
+[submodule "bm/behavioral-model"]
+        path = bm/behavioral-model
+        url = http://192.168.2.35:8081/infrawaves_nanjin/behavioral-model.git
+

@@ -1,0 +1,6 @@
+[submodule "SAI"]
+        path = SAI
+        url = http://192.168.2.35:8081/infrawaves_nanjin/SAI.git
+        ignore = dirty
+        branch = v1.3
+

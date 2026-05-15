@@ -1,0 +1,125 @@
+[submodule "sonic-swss-common"]
+	path = src/sonic-swss-common
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-swss-common.git
+	branch = 202305
+[submodule "sonic-linux-kernel"]
+	path = src/sonic-linux-kernel
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-linux-kernel.git
+	branch = 202305
+[submodule "sonic-sairedis"]
+	path = src/sonic-sairedis
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-sairedis.git
+	branch = localsub
+[submodule "sonic-swss"]
+	path = src/sonic-swss
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-swss.git
+	branch = 202305
+[submodule "src/p4c-bm/p4c-bm"]
+	path = platform/p4/p4c-bm/p4c-bm
+	url = http://192.168.2.35:8081/infrawaves_nanjin/p4c-bm.git
+[submodule "src/p4-hlir/p4-hlir"]
+	path = platform/p4/p4-hlir/p4-hlir
+	url = http://192.168.2.35:8081/infrawaves_nanjin/p4-hlir.git
+[submodule "sonic-dbsyncd"]
+	path = src/sonic-dbsyncd
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-dbsyncd.git
+[submodule "src/sonic-py-swsssdk"]
+	path = src/sonic-py-swsssdk
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-py-swsssdk.git
+[submodule "src/sonic-snmpagent"]
+	path = src/sonic-snmpagent
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-snmpagent.git
+[submodule "src/ptf"]
+	path = src/ptf
+	url = http://192.168.2.35:8081/infrawaves_nanjin/ptf.git
+[submodule "src/sonic-utilities"]
+	path = src/sonic-utilities
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-utilities.git
+	branch = 202305
+[submodule "platform/broadcom/sonic-platform-modules-arista"]
+	path = platform/broadcom/sonic-platform-modules-arista
+	url = http://192.168.2.35:8081/infrawaves_nanjin/arista-sonic.git
+[submodule "src/sonic-platform-common"]
+	path = src/sonic-platform-common
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-platform-common.git
+	branch = 202305
+[submodule "src/sonic-platform-daemons"]
+	path = src/sonic-platform-daemons
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-platform-daemons.git
+	branch = 202305
+[submodule "src/sonic-platform-pde"]
+	path = src/sonic-platform-pde
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-platform-pdk-pde.git
+[submodule "src/sonic-frr/frr"]
+	path = src/sonic-frr/frr
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-frr.git
+	branch = frr/8.5
+[submodule "platform/p4/p4-hlir/p4-hlir-v1.1"]
+	path = platform/p4/p4-hlir/p4-hlir-v1.1
+	url = http://192.168.2.35:8081/infrawaves_nanjin/p4-hlir-v1.1.git
+[submodule "platform/p4/SAI-P4-BM"]
+	path = platform/p4/SAI-P4-BM
+	url = http://192.168.2.35:8081/infrawaves_nanjin/SAI-P4-BM.git
+[submodule "platform/barefoot/sonic-platform-modules-arista"]
+	path = platform/barefoot/sonic-platform-modules-arista
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-aristanetwork.git
+[submodule "platform/mellanox/hw-management/hw-mgmt"]
+	path = platform/mellanox/hw-management/hw-mgmt
+	url = http://192.168.2.35:8081/infrawaves_nanjin/hw-mgmt-mellanox.git
+[submodule "src/redis-dump-load"]
+	path = src/redis-dump-load
+	url = http://192.168.2.35:8081/infrawaves_nanjin/redis-dump-load.git
+[submodule "src/scapy"]
+	path = src/scapy
+	url = http://192.168.2.35:8081/infrawaves_nanjin/scapy.git
+[submodule "src/sonic-mgmt-framework"]
+	path = src/sonic-mgmt-framework
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-mgmt-framework.git
+[submodule "src/sonic-ztp"]
+	path = src/sonic-ztp
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-ztp.git
+[submodule "src/sonic-restapi"]
+	path = src/sonic-restapi
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-restapi.git
+	branch = master
+[submodule "src/sonic-mgmt-common"]
+	path = src/sonic-mgmt-common
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-mgmt-common.git
+[submodule "src/wpasupplicant/sonic-wpa-supplicant"]
+	path = src/wpasupplicant/sonic-wpa-supplicant
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-wpa-supplicant.git
+[submodule "platform/broadcom/saibcm-modules-dnx"]
+	path = platform/broadcom/saibcm-modules-dnx
+	url = http://192.168.2.35:8081/infrawaves_nanjin/saibcm-modules.git
+	branch =  sdk-6.5.22-gpl-dnx
+[submodule "platform/broadcom/sonic-platform-modules-nokia"]
+	path = platform/broadcom/sonic-platform-modules-nokia
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-platform-nokia.git
+[submodule "src/linkmgrd"]
+	path = src/linkmgrd
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-linkmgrd.git
+	branch = 202305
+[submodule "src/sonic-p4rt/sonic-pins"]
+	path = src/sonic-p4rt/sonic-pins
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-pins.git
+[submodule "src/ptf-py3"]
+	path = src/ptf-py3
+	url = http://192.168.2.35:8081/infrawaves_nanjin/ptf.git
+[submodule "src/dhcprelay"]
+	path = src/dhcprelay
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-dhcp-relay.git
+  branch = localsub
+[submodule "src/sonic-host-services"]
+	path = src/sonic-host-services
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-host-services.git
+	branch = 202305
+[submodule "src/sonic-gnmi"]
+	path = src/sonic-gnmi
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-gnmi.git
+	branch = 202305
+[submodule "src/sonic-genl-packet"]
+	path = src/sonic-genl-packet
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-genl-packet.git
+[submodule "src/dhcpmon"]
+	path = src/dhcpmon
+	url = http://192.168.2.35:8081/infrawaves_nanjin/sonic-dhcpmon.git

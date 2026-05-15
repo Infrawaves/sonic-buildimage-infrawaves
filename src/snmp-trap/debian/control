@@ -1,0 +1,16 @@
+Source: snmp-trap
+Section: devel
+Priority: optional
+Maintainer: LinJing <linjing@infrawaves.com>
+Build-Depends: debhelper (>= 8.0.0),
+Standards-Version: 3.9.3
+Homepage: http://172.30.18.240/fenghao/snmp-trap.git
+XS-Go-Import-Path: 172.30.18.240/fenghao/snmp-trap
+
+Package: mercury-snmp-trap
+Architecture: any
+Built-Using: ${misc:Built-Using}
+Depends: ${misc:Depends},
+         ${shlibs:Depends}
+Description: SONiC SNMP Trap
+ snmp-trap
