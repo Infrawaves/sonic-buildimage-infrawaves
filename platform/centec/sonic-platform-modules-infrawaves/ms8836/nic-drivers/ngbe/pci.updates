@@ -1,0 +1,85 @@
+################################################################################
+#
+# WangXun 10GbE PCI Express Linux Network Driver
+# Copyright(c) 2015 - 2017 Beijing WangXun Technology Co., Ltd.
+#
+# This program is free software; you can redistribute it and/or modify it
+# under the terms and conditions of the GNU General Public License,
+# version 2, as published by the Free Software Foundation.
+#
+# This program is distributed in the hope it will be useful, but WITHOUT
+# ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+# FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for
+# more details.
+#
+# The full GNU General Public License is included in this distribution in
+# the file called "COPYING".
+#
+# Contact Information:
+# Software Team <linux.nic@trustnetic.com>
+# WangXun Technology, HuaXing Times Square A507, Hangzhou, China.
+#
+################################################################################
+
+# updates for the system pci.ids file
+#
+# IMPORTANT!  Entries in this list must be sorted as they
+#             would appear in the system pci.ids file.  Entries
+#             are sorted by ven, dev, subven, subdev
+#             (numerical order).
+#
+8088  WangXun(R)
+	0100  WX1860AL-W Gigabit Ethernet Controller
+	0101  WX1860A2 Gigabit Ethernet Controller
+		4c52 2024  LRES2024PT Dual-port 1Gb Ethernet Network Adapter
+		4c52 2025  LRES2025PT Quad-port 1Gb Ethernet Network Adapter
+		4c52 2027  LRES2027PF Dual-port 1Gb Ethernet Server Adapter
+		4c52 3018  LRES3018PT Dual-port 1Gb Ethernet Server Adapter for OCP
+		8088 0201  Dual-Port Ethernet Network Adaptor SF200T
+		8088 0501  Dual-Port Ethernet Network Adapter SF200T-C101
+		8088 0901  Dual-Port Ethernet Network Adapter SF200T-B401
+		8088 0b01  Dual-Port Ethernet Network Adapter SF200T-B402
+		8088 4201  Dual-Port Ethernet Network Adaptor SF200T (WOL)
+		8088 8201  Dual-Port Ethernet Network Adaptor SF200T (NCSI)
+		8088 c201  Dual-Port Ethernet Network Adaptor SF200T (WOL, NCSI)
+	0102  WX1860A2S Gigabit Ethernet Controller
+		8088 0210  Dual-Port Ethernet Network Adaptor SF200T-S
+	0103  WX1860A4 Gigabit Ethernet Controller
+		1bd4 009e  ENPW2100-T4
+		4c52 2028  LRES2028PF Quad-port 1Gb Ethernet Server Adapter
+		4c52 3019  LRES3019PT Quad-port 1Gb Ethernet Server Adapter for OCP
+		8088 0401  Qual-Port Ethernet Network Adaptor SF400T
+		8088 0440  Qual-Port Ethernet Network Adaptor SF400-OCP
+		8088 0a01  Quad-Port Ethernet Network Adapter SF400T-B401
+		8088 0c01  Quad-Port Ethernet Network Adapter SF400T-B402
+		8088 4401  Quad-Port Ethernet Network Adapter SF400T (WOL)
+		8088 8103  Quad-Port Ethernet Network Adaptor SF400T (NCSI)
+		8088 8401  Quad-Port Ethernet Network Adapter SF400T (NCSI)
+		8088 c103  Quad-Port Ethernet Network Adaptor SF400T (WOL, NCSI)
+		8088 c401  Quad-Port Ethernet Network Adapter SF400T (WOL, NCSI)
+	0104  WX1860A4S Gigabit Ethernet Controller
+		8088 0410  Qual-Port Ethernet Network Adaptor SF400T-S
+	0105  WX1860AL2 Gigabit Ethernet Controller
+		8088 0202  Dual-Port Ethernet Network Adaptor SF200HT
+		8088 4202  Dual-Port Ethernet Network Adaptor SF200HT (WOL)
+		8088 8202  Dual-Port Ethernet Network Adaptor SF200HT (NCSI)
+		8088 c202  Dual-Port Ethernet Network Adaptor SF200HT (WOL, NCSI)
+	0106  WX1860AL2S Gigabit Ethernet Controller
+		8088 0220  Dual-Port Ethernet Network Adaptor SF200HT-S
+	0107  WX1860AL4 Gigabit Ethernet Controller
+		8088 0402  Qual-Port Ethernet Network Adaptor SF400HT
+		8088 4402  Quad-Port Ethernet Network Adaptor SF400HT (WOL)
+		8088 8402  Quad-Port Ethernet Network Adaptor SF400HT (NCSI)
+		8088 c402  Quad-Port Ethernet Network Adaptor SF400HT (WOL, NCSI)
+	0108  WX1860AL4S Gigabit Ethernet Controller
+		8088 0420  Qual-Port Ethernet Network Adaptor SF400HT-S
+	0109  WX1860-LC Gigabit Ethernet Controller
+	010a  WX1860A1 Gigabit Ethernet Controller
+		4c52 2026  LRES2026PF Single-port 1Gb Ethernet Network Adapter
+		4c52 2034  LRES2034PT Single-port 1Gb Ethernet Network Adapter
+	010b  WX1860AL1 Gigabit Ethernet Controller
+		4c52 2215  LRES2215PT Single-port 1Gb Ethernet Network Adapter
+		8088 0102  Single-Port Ethernet Network Adaptor SF100HT
+		8088 4102  Single-Port Ethernet Network Adaptor SF100HT (WOL)
+		8088 8102  Single-Port Ethernet Network Adaptor SF100HT (NCSI)
+		8088 c102  Single-Port Ethernet Network Adaptor SF100HT (WOL, NCSI)

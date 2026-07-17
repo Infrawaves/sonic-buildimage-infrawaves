@@ -1,0 +1,48 @@
+KERNELDIR ?= /opt/mpx
+ARCH ?= arm64
+CROSS_COMPILE ?=aarch64-linux-gnu-
+PWD := $(shell pwd)
+
+
+KBUILD_CFLAGS +=  -I./include/ -I./ -I./base -DCONFIG_RNPM_FPGA \
+                -g -O2 \
+                -DNIC_BASE_OFF=0x0 -DPORT_ASSIGN_VERSION=1 -DQUEUES_PEER_FUN=8     -DN10 -DRNPM_MAX_VF_CNT=64   \
+				-DRNP_PKT_TIMEOUT=100 -DRNP_RX_PKT_POLL_BUDGET=128 -DRNP_PKT_TIMEOUT_TX=200 -DFT_PADDING  -DRNPM_IRQ_CHECK_USEC=10000
+
+#                -Wno-unused-function -Wno-unused-variable -Wno-unused-label 
+obj-m := rnpm.o
+rnpm-objs :=   \
+		rnpm_common.o \
+		rnpm_debugfs.o \
+		rnpm_ethtool.o \
+		rnpm_lib.o \
+		rnpm_main.o \
+		rnpm_mbx.o \
+		rnpm_vu440.o \
+		rnpm_n10.o \
+		rnpm_pcs.o \
+		rnpm_mbx_fw.o\
+		rnpm_phy.o \
+		rnpm_sriov.o \
+		rnpm_compat.o \
+		rnpm_sysfs.o \
+		rnpm_tc.o \
+		rnpm_ptp.o
+
+ifeq ($(RNPM_DCB_SUPPORT),y)
+	rnpm-objs += rnpm_dcb.o
+	EXTRA_CFLAGS += -DNET_FEATURE_DCB
+endif
+
+
+
+all:
+	@echo =========== Create Crypto Device Driver ===========
+	$(MAKE) -C $(KERNELDIR) M=$(PWD) ARCH=$(ARCH) CROSS_COMPILE=$(CROSS_COMPILE) modules
+
+modules_install:
+	$(MAKE) -C $(KERNELDIR) M=$(PWD) modules_install
+
+clean:
+	$(MAKE) -C $(KERNELDIR) M=$(PWD) ARCH=$(ARCH) CROSS_COMPILE=$(CROSS_COMPILE) clean 
+
